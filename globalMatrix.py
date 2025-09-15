@@ -13,9 +13,6 @@ class globalMatrix:
         A = np.linalg.inv(self.lastUpdate[-1])
         self.lastUpdate.pop()
         self.MATRIX = self.MATRIX @ A
-    
-    def rebackMatrix(self):
-        self.MATRIX = self.MATRIX @ self.lastUpdate
 
     def getMatrix(self):
         return self.MATRIX
